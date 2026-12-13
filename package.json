@@ -1,0 +1,8 @@
+{
+  "name": "multi-channel-chatbot",
+  "version": "1.0.0",
+  "description": "بوت واحد لواتساب وماسنجر وإنستجرام",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
